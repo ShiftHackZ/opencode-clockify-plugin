@@ -1,6 +1,6 @@
 {
   "name": "@morozinc/opencode-clockify-plugin",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "repository": "git+https://github.com/ShiftHackZ/opencode-clockify-plugin.git",
   "keywords": [
