@@ -1,6 +1,17 @@
 {
-  "name": "opencode-clockify-plugin",
+  "name": "@morozinc/opencode-clockify-plugin",
   "version": "0.1.0",
+  "license": "MIT",
+  "repository": "git+https://github.com/ShiftHackZ/opencode-clockify-plugin.git",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "clockify"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "description": "Manage multiple Clockify accounts with the official Clockify MCP server in OpenCode Desktop.",
   "type": "module",
   "exports": {
@@ -8,11 +19,15 @@
     "./gui-experimental": "./dist/gui-experimental.cjs",
     "./rpc": "./src/rpc.ts"
   },
-  "files": ["src", "dist"],
+  "files": [
+    "src",
+    "dist",
+    "docs/screenshots"
+  ],
   "scripts": {
     "build": "vite build",
     "check": "tsc --noEmit",
-    "prepack": "npm run build"
+    "prepack": "npm run check && npm run build"
   },
   "dependencies": {
     "@opencode/plugin": "2.4.3",

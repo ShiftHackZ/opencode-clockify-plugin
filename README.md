@@ -5,7 +5,15 @@ own alias, API key, region, and tool namespace. The plugin connects to
 [Clockify’s official hosted MCP server](https://clockify.me/help/integrations-and-add-ons/use-clockify-mcp-server-to-connect-to-ai-agent)
 at `https://api.clockify.me/mcp-server/mcp`.
 
-## Install locally
+## Quick install
+
+For OpenCode Desktop V2, install the plugin from [npm](https://www.npmjs.com/package/@morozinc/opencode-clockify-plugin):
+
+```sh
+opencode plugin add @morozinc/opencode-clockify-plugin
+```
+
+## Build from source
 
 Requires OpenCode Desktop V2 and Node.js 20.19+ or 22.12+. The plugin was
 built against OpenCode 2.4.3 and uses its experimental Desktop plugin API.
@@ -48,7 +56,6 @@ times out, check Clockify before retrying.
 
 [MIT License](LICENSE). Developed by [Moroz Inc.](https://moroz.cc).
 
-Inspired by the [eLLMsha Clockify plugin](https://github.com/ShiftHackZ/ellmsha/tree/main/plugins/clockify).
 Logo from [Simple Icons](https://simpleicons.org/).
 
 This project is not affiliated with OpenCode or Anomaly.
