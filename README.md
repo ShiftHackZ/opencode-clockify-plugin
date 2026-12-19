@@ -7,16 +7,18 @@ at `https://api.clockify.me/mcp-server/mcp`.
 
 ## Quick install
 
-For OpenCode Desktop V2, install the plugin from [npm](https://www.npmjs.com/package/@morozinc/opencode-clockify-plugin):
+For OpenCode Desktop 2.6.4, install the Rune version from [npm](https://www.npmjs.com/package/@morozinc/opencode-clockify-plugin):
 
 ```sh
-opencode plugin add @morozinc/opencode-clockify-plugin
+opencode plugin add @morozinc/opencode-clockify-plugin@0.2.0
 ```
+
+Enable **Clockify** when prompted. It uses `server-write` for account RPCs and
+OpenCode’s built-in sign-in and credential management.
 
 ## Build from source
 
-Requires OpenCode Desktop V2 and Node.js 20.19+ or 22.12+. The plugin was
-built against OpenCode 2.4.3 and uses its experimental Desktop plugin API.
+Desktop loads the Rune source in `gui/` directly.
 
 ```sh
 cd opencode-clockify-plugin
@@ -38,9 +40,10 @@ config (`~/.config/opencode/opencode.json(c)` or its XDG equivalent):
 
 1. Select OpenCode Desktop’s own server. Open **Settings > Clockify** or choose
    **Clockify** from the command palette.
-2. Enter an alias and pick the account’s Clockify data region. Get the API key
-   from **Clockify > Preferences > Advanced > Manage API keys**. The plugin
-   checks the key against the regional profile API before saving it.
+2. Enter an alias, pick the account’s data region, and select **Add account**.
+   Paste the key from **Clockify > Preferences > Advanced > Manage API keys**
+   and select **Connect**. The plugin checks the key against the regional
+   profile API before saving it.
 3. Use the alias in chat: “Using Clockify work, summarize my time last week.”
 
 ![Clockify settings with the account alias and data region selector](docs/screenshots/add-account.png)
